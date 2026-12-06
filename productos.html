@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explora la carta de Casa Oliva: cocina de temporada, parrilla y postres artesanales.">
+  <title>Nuestra carta | Casa Oliva</title>
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    :root{--oliva:#65734b;--oliva-dark:#3f4a30;--crema:#f8f6f0;--tinta:#282a24;--oro:#c49b58}
+    body{color:var(--tinta);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:#fff}.navbar{background:rgba(255,255,255,.97)}
+    .navbar-brand{font-family:Georgia,serif;font-size:1.55rem;font-weight:700;color:var(--oliva-dark)!important;letter-spacing:.03em}.brand-mark{color:var(--oro)}
+    .nav-link{color:#45483e}.nav-link:hover,.nav-link.active{color:var(--oliva)!important}.btn-oliva{--bs-btn-color:#fff;--bs-btn-bg:var(--oliva);--bs-btn-border-color:var(--oliva);--bs-btn-hover-bg:var(--oliva-dark);--bs-btn-hover-border-color:var(--oliva-dark);--bs-btn-hover-color:#fff}
+    .eyebrow{text-transform:uppercase;letter-spacing:.2em;color:var(--oro);font-size:.8rem;font-weight:700}.section-pad{padding:5rem 0}.section-title{font-family:Georgia,serif;color:var(--oliva-dark)}
+    .soft-bg{background:var(--crema)}.dish-card{border:0;box-shadow:0 10px 30px #20271614;height:100%}.dish-card img{height:235px;object-fit:cover}.price{color:var(--oliva);font-weight:700}
+    .site-footer{background:#24271f;color:#e9e7df}.site-footer a{color:#d7c08f;text-decoration:none}.site-footer a:hover{text-decoration:underline}.form-control:focus{border-color:var(--oliva);box-shadow:0 0 0 .2rem #65734b26}
+    @media(max-width:767px){.section-pad{padding:3.5rem 0}}
+  </style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg sticky-top shadow-sm" aria-label="Navegación principal"><div class="container">
+    <a class="navbar-brand" href="index.html"><span class="brand-mark">✦</span> Casa Oliva</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Abrir navegación"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="mainNav"><ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+      <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li><li class="nav-item"><a class="nav-link" href="nosotros.html">Sobre nosotros</a></li>
+      <li class="nav-item"><a class="nav-link active" aria-current="page" href="productos.html">Nuestra carta</a></li><li class="nav-item"><a class="nav-link" href="contacto.html">Contáctanos</a></li>
+      <li class="nav-item ms-lg-2"><button class="btn btn-oliva btn-sm px-3" data-bs-toggle="modal" data-bs-target="#loginModal">Iniciar sesión</button></li>
+    </ul></div>
+  </div></nav>
+  <main>
+    <section class="soft-bg py-5"><div class="container py-lg-4"><p class="eyebrow mb-2">Hecho al momento</p><h1 class="section-title display-4">Nuestra carta</h1><p class="lead text-secondary mb-0">Sabores de temporada, preparados con ingredientes frescos.</p></div></section>
+    <section class="section-pad"><div class="container">
+      <div class="text-center mb-5"><p class="eyebrow">Favoritos de Casa Oliva</p><h2 class="section-title display-5">Un buen plato siempre reúne</h2></div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4"><article class="card dish-card"><img src="img/ensalada-casa.jpg" class="card-img-top" alt="Ensalada fresca de vegetales y semillas"><div class="card-body p-4"><div class="d-flex justify-content-between gap-2"><h3 class="h5 section-title">Huerta de temporada</h3><span class="price">$ 8.900</span></div><p class="text-secondary mb-0">Hojas frescas, vegetales asados, semillas y vinagreta de hierbas.</p></div></article></div>
+        <div class="col-md-6 col-lg-4"><article class="card dish-card"><img src="img/plato-principal.jpg" class="card-img-top" alt="Corte de carne a la parrilla con acompañamientos"><div class="card-body p-4"><div class="d-flex justify-content-between gap-2"><h3 class="h5 section-title">Parrilla de la casa</h3><span class="price">$ 22.500</span></div><p class="text-secondary mb-0">Corte a la parrilla con vegetales del día y salsa de la casa.</p></div></article></div>
+        <div class="col-md-6 col-lg-4"><article class="card dish-card"><img src="img/postre-artesanal.jpg" class="card-img-top" alt="Postre artesanal acompañado de fruta"><div class="card-body p-4"><div class="d-flex justify-content-between gap-2"><h3 class="h5 section-title">Dulce momento</h3><span class="price">$ 7.200</span></div><p class="text-secondary mb-0">Postre artesanal elaborado con fruta fresca de estación.</p></div></article></div>
+        <div class="col-md-6 col-lg-4"><article class="card dish-card"><img src="img/ensalada-casa.jpg" class="card-img-top" alt="Ingredientes frescos para preparar una pasta"><div class="card-body p-4"><div class="d-flex justify-content-between gap-2"><h3 class="h5 section-title">Pasta del huerto</h3><span class="price">$ 17.900</span></div><p class="text-secondary mb-0">Pasta fresca con salsa de tomate, albahaca y queso.</p></div></article></div>
+        <div class="col-md-6 col-lg-4"><article class="card dish-card"><img src="img/plato-principal.jpg" class="card-img-top" alt="Plato caliente servido al estilo de la casa"><div class="card-body p-4"><div class="d-flex justify-content-between gap-2"><h3 class="h5 section-title">Arroz de temporada</h3><span class="price">$ 16.500</span></div><p class="text-secondary mb-0">Arroz cremoso con vegetales, hierbas frescas y toque cítrico.</p></div></article></div>
+        <div class="col-md-6 col-lg-4"><article class="card dish-card"><img src="img/postre-artesanal.jpg" class="card-img-top" alt="Fruta fresca utilizada en los postres de la casa"><div class="card-body p-4"><div class="d-flex justify-content-between gap-2"><h3 class="h5 section-title">Fruta y crema</h3><span class="price">$ 6.800</span></div><p class="text-secondary mb-0">Fruta fresca de estación con crema batida artesanal.</p></div></article></div>
+      </div>
+      <p class="small text-secondary mt-4">Los precios y la disponibilidad pueden variar según los productos de temporada.</p>
+    </div></section>
+    <section class="soft-bg section-pad text-center"><div class="container"><p class="eyebrow">¿Una ocasión especial?</p><h2 class="section-title display-5">Nos encantará recibirte</h2><a href="contacto.html" class="btn btn-oliva px-4 mt-3">Contáctanos</a></div></section>
+  </main>
+  <footer class="site-footer py-4"><div class="container d-flex flex-wrap justify-content-between gap-3"><span>© 2026 Casa Oliva · Cocina de temporada</span><div class="d-flex gap-3"><a href="https://www.tripadvisor.com/" target="_blank" rel="noopener noreferrer">Tripadvisor</a><a href="https://www.google.com/maps" target="_blank" rel="noopener noreferrer">Google Maps</a><a href="contacto.html">Contacto</a></div></div></footer>
+  <div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginTitle" aria-hidden="true"><div class="modal-dialog modal-dialog-centered"><div class="modal-content">
+    <div class="modal-header"><div><p class="eyebrow mb-1">Casa Oliva</p><h2 class="modal-title fs-4 section-title" id="loginTitle">Iniciar sesión</h2></div><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button></div>
+    <div class="modal-body"><form id="loginForm"><div class="mb-3"><label class="form-label" for="loginUser">Usuario o correo electrónico</label><input class="form-control" id="loginUser" autocomplete="username" required></div><div class="mb-3"><label class="form-label" for="loginPassword">Contraseña</label><input class="form-control" id="loginPassword" type="password" autocomplete="current-password" required></div><p id="loginError" class="text-danger small d-none" role="alert"></p><button class="btn btn-oliva w-100" type="submit">Entrar</button></form><p class="text-center small mt-3 mb-0">¿Aún no tienes cuenta? <a href="registro.html">Regístrate aquí</a></p></div>
+  </div></div></div>
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script>
+    document.getElementById('loginForm').addEventListener('submit', function (event) {
+      event.preventDefault();
+      const login = document.getElementById('loginUser').value.trim().toLowerCase();
+      const password = document.getElementById('loginPassword').value;
+      const error = document.getElementById('loginError');
+      try {
+        const users = JSON.parse(localStorage.getItem('casaOlivaUsuarios') || '[]');
+        const user = users.find(function (item) { return (item.username.toLowerCase() === login || item.email.toLowerCase() === login) && item.password === password; });
+        if (!user) { error.textContent = 'Usuario o contraseña incorrectos. Revisa tus datos o regístrate.'; error.classList.remove('d-none'); return; }
+        sessionStorage.setItem('casaOlivaSesion', JSON.stringify({ name: user.name }));
+        if (window.location.pathname.split('/').pop() === 'index.html') {
+          window.location.hash = 'cuenta';
+          window.location.reload();
+        } else {
+          window.location.href = 'index.html#cuenta';
+        }
+      } catch (storageError) { error.textContent = 'No fue posible acceder al almacenamiento local de este navegador.'; error.classList.remove('d-none'); }
+    });
+  </script>
+</body>
+</html>

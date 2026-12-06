@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Comunícate con Casa Oliva para resolver tus dudas o compartir tus comentarios.">
+  <title>Contáctanos | Casa Oliva</title>
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    :root{--oliva:#65734b;--oliva-dark:#3f4a30;--crema:#f8f6f0;--tinta:#282a24;--oro:#c49b58}
+    body{color:var(--tinta);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:#fff}.navbar{background:rgba(255,255,255,.97)}
+    .navbar-brand{font-family:Georgia,serif;font-size:1.55rem;font-weight:700;color:var(--oliva-dark)!important;letter-spacing:.03em}.brand-mark{color:var(--oro)}
+    .nav-link{color:#45483e}.nav-link:hover,.nav-link.active{color:var(--oliva)!important}.btn-oliva{--bs-btn-color:#fff;--bs-btn-bg:var(--oliva);--bs-btn-border-color:var(--oliva);--bs-btn-hover-bg:var(--oliva-dark);--bs-btn-hover-border-color:var(--oliva-dark);--bs-btn-hover-color:#fff}
+    .eyebrow{text-transform:uppercase;letter-spacing:.2em;color:var(--oro);font-size:.8rem;font-weight:700}.section-pad{padding:5rem 0}.section-title{font-family:Georgia,serif;color:var(--oliva-dark)}
+    .soft-bg{background:var(--crema)}.contact-card{border:0;box-shadow:0 10px 30px #20271614}.site-footer{background:#24271f;color:#e9e7df}.site-footer a{color:#d7c08f;text-decoration:none}.site-footer a:hover{text-decoration:underline}
+    .form-control:focus{border-color:var(--oliva);box-shadow:0 0 0 .2rem #65734b26}
+    @media(max-width:767px){.section-pad{padding:3.5rem 0}}
+  </style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg sticky-top shadow-sm" aria-label="Navegación principal"><div class="container">
+    <a class="navbar-brand" href="index.html"><span class="brand-mark">✦</span> Casa Oliva</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Abrir navegación"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="mainNav"><ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+      <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li><li class="nav-item"><a class="nav-link" href="nosotros.html">Sobre nosotros</a></li>
+      <li class="nav-item"><a class="nav-link" href="productos.html">Nuestra carta</a></li><li class="nav-item"><a class="nav-link active" aria-current="page" href="contacto.html">Contáctanos</a></li>
+      <li class="nav-item ms-lg-2"><button class="btn btn-oliva btn-sm px-3" data-bs-toggle="modal" data-bs-target="#loginModal">Iniciar sesión</button></li>
+    </ul></div>
+  </div></nav>
+  <main>
+    <section class="soft-bg py-5"><div class="container py-lg-4"><p class="eyebrow mb-2">Estamos para ayudarte</p><h1 class="section-title display-4">Contáctanos</h1><p class="lead text-secondary mb-0">Cuéntanos qué necesitas. Te responderemos con gusto.</p></div></section>
+    <section class="section-pad"><div class="container"><div class="row g-5">
+      <div class="col-lg-7"><div class="card contact-card p-4 p-md-5"><div class="card-body p-0"><h2 class="section-title h3 mb-4">Envíanos un mensaje</h2>
+        <form id="contactForm">
+          <div class="row g-3">
+            <div class="col-md-6"><label class="form-label" for="contactName">Nombre completo</label><input class="form-control" id="contactName" name="name" autocomplete="name" required></div>
+            <div class="col-md-6"><label class="form-label" for="contactEmail">Correo electrónico</label><input class="form-control" id="contactEmail" name="email" type="email" autocomplete="email" required></div>
+            <div class="col-12"><label class="form-label" for="contactPhone">Teléfono</label><input class="form-control" id="contactPhone" name="phone" type="tel" autocomplete="tel" minlength="7" maxlength="20" required></div>
+            <div class="col-12"><label class="form-label" for="contactMessage">Mensaje</label><textarea class="form-control" id="contactMessage" name="message" rows="5" required></textarea></div>
+            <div class="col-12"><button class="btn btn-oliva px-4" type="submit">Enviar mensaje</button><p id="contactFeedback" class="small mt-3 mb-0" role="status"></p></div>
+          </div>
+        </form>
+        <p class="small text-secondary mt-3 mb-0">Este formulario es una demostración y no envía datos a un servidor.</p>
+      </div></div></div>
+      <aside class="col-lg-5"><p class="eyebrow">Casa Oliva</p><h2 class="section-title h3 mb-4">Nos encontramos</h2>
+        <div class="mb-4"><h3 class="h6">Horario</h3><p class="text-secondary mb-0">Lunes a sábado<br>12:00 p. m. – 10:00 p. m.</p></div>
+        <div class="mb-4"><h3 class="h6">Correo</h3><a href="mailto:hola@casaoliva.example">hola@casaoliva.example</a></div>
+        <div class="mb-4"><h3 class="h6">Teléfono</h3><a href="tel:+570000000000">+57 (000) 000 0000</a></div>
+        <div><h3 class="h6">Sitios de interés</h3><p class="mb-2"><a href="https://www.tripadvisor.com/" target="_blank" rel="noopener noreferrer">Tripadvisor · descubre restaurantes</a></p><p><a href="https://www.google.com/maps" target="_blank" rel="noopener noreferrer">Google Maps · encuentra cómo llegar</a></p></div>
+      </aside>
+    </div></div></section>
+  </main>
+  <footer class="site-footer py-4"><div class="container d-flex flex-wrap justify-content-between gap-3"><span>© 2026 Casa Oliva · Cocina de temporada</span><div class="d-flex gap-3"><a href="https://www.tripadvisor.com/" target="_blank" rel="noopener noreferrer">Tripadvisor</a><a href="https://www.google.com/maps" target="_blank" rel="noopener noreferrer">Google Maps</a><a href="contacto.html">Contacto</a></div></div></footer>
+  <div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginTitle" aria-hidden="true"><div class="modal-dialog modal-dialog-centered"><div class="modal-content">
+    <div class="modal-header"><div><p class="eyebrow mb-1">Casa Oliva</p><h2 class="modal-title fs-4 section-title" id="loginTitle">Iniciar sesión</h2></div><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button></div>
+    <div class="modal-body"><form id="loginForm"><div class="mb-3"><label class="form-label" for="loginUser">Usuario o correo electrónico</label><input class="form-control" id="loginUser" autocomplete="username" required></div><div class="mb-3"><label class="form-label" for="loginPassword">Contraseña</label><input class="form-control" id="loginPassword" type="password" autocomplete="current-password" required></div><p id="loginError" class="text-danger small d-none" role="alert"></p><button class="btn btn-oliva w-100" type="submit">Entrar</button></form><p class="text-center small mt-3 mb-0">¿Aún no tienes cuenta? <a href="registro.html">Regístrate aquí</a></p></div>
+  </div></div></div>
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script>
+    document.getElementById('contactForm').addEventListener('submit', function (event) {
+      event.preventDefault();
+      document.getElementById('contactFeedback').textContent = 'Gracias por escribirnos. El formulario es una demostración y tu mensaje no se envió.';
+      document.getElementById('contactFeedback').className = 'small mt-3 mb-0 text-success';
+      event.currentTarget.reset();
+    });
+    document.getElementById('loginForm').addEventListener('submit', function (event) {
+      event.preventDefault();
+      const login = document.getElementById('loginUser').value.trim().toLowerCase();
+      const password = document.getElementById('loginPassword').value;
+      const error = document.getElementById('loginError');
+      try {
+        const users = JSON.parse(localStorage.getItem('casaOlivaUsuarios') || '[]');
+        const user = users.find(function (item) { return (item.username.toLowerCase() === login || item.email.toLowerCase() === login) && item.password === password; });
+        if (!user) { error.textContent = 'Usuario o contraseña incorrectos. Revisa tus datos o regístrate.'; error.classList.remove('d-none'); return; }
+        sessionStorage.setItem('casaOlivaSesion', JSON.stringify({ name: user.name }));
+        if (window.location.pathname.split('/').pop() === 'index.html') {
+          window.location.hash = 'cuenta';
+          window.location.reload();
+        } else {
+          window.location.href = 'index.html#cuenta';
+        }
+      } catch (storageError) { error.textContent = 'No fue posible acceder al almacenamiento local de este navegador.'; error.classList.remove('d-none'); }
+    });
+  </script>
+</body>
+</html>

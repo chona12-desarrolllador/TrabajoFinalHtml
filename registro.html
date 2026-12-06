@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Crea tu cuenta en Casa Oliva.">
+  <title>Registro | Casa Oliva</title>
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    :root{--oliva:#65734b;--oliva-dark:#3f4a30;--crema:#f8f6f0;--tinta:#282a24;--oro:#c49b58}
+    body{color:var(--tinta);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--crema);min-height:100vh;display:flex;flex-direction:column}
+    .navbar{background:rgba(255,255,255,.97)}.navbar-brand{font-family:Georgia,serif;font-size:1.55rem;font-weight:700;color:var(--oliva-dark)!important;letter-spacing:.03em}
+    .brand-mark{color:var(--oro)}.nav-link{color:#45483e}.nav-link:hover,.nav-link.active{color:var(--oliva)!important}
+    .btn-oliva{--bs-btn-color:#fff;--bs-btn-bg:var(--oliva);--bs-btn-border-color:var(--oliva);--bs-btn-hover-bg:var(--oliva-dark);--bs-btn-hover-border-color:var(--oliva-dark);--bs-btn-hover-color:#fff}
+    .eyebrow{text-transform:uppercase;letter-spacing:.2em;color:var(--oro);font-size:.8rem;font-weight:700}.section-title{font-family:Georgia,serif;color:var(--oliva-dark)}
+    .register-card{border:0;box-shadow:0 10px 30px #20271614}.form-control:focus{border-color:var(--oliva);box-shadow:0 0 0 .2rem #65734b26}
+    .site-footer{margin-top:auto;background:#24271f;color:#e9e7df}.site-footer a{color:#d7c08f;text-decoration:none}.site-footer a:hover{text-decoration:underline}
+  </style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg sticky-top shadow-sm" aria-label="Navegación principal"><div class="container">
+    <a class="navbar-brand" href="index.html"><span class="brand-mark">✦</span> Casa Oliva</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Abrir navegación"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="mainNav"><ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+      <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li><li class="nav-item"><a class="nav-link" href="nosotros.html">Sobre nosotros</a></li>
+      <li class="nav-item"><a class="nav-link" href="productos.html">Nuestra carta</a></li><li class="nav-item"><a class="nav-link" href="contacto.html">Contáctanos</a></li>
+      <li class="nav-item ms-lg-2"><a class="btn btn-outline-success btn-sm px-3" href="index.html">Volver al inicio</a></li>
+    </ul></div>
+  </div></nav>
+  <main class="container py-5">
+    <div class="row justify-content-center"><div class="col-lg-8 col-xl-7">
+      <div class="text-center mb-4"><p class="eyebrow mb-2">Únete a Casa Oliva</p><h1 class="section-title display-5">Crear una cuenta</h1><p class="text-secondary">Completa tus datos para registrarte.</p></div>
+      <div class="card register-card p-4 p-md-5"><div class="card-body p-0">
+        <form id="registerForm">
+          <div class="row g-3">
+            <div class="col-12"><label class="form-label" for="fullName">Nombre completo</label><input class="form-control" id="fullName" name="name" autocomplete="name" minlength="3" maxlength="100" required></div>
+            <div class="col-md-6"><label class="form-label" for="documentId">Documento de identificación</label><input class="form-control" id="documentId" name="document" autocomplete="off" minlength="5" maxlength="20" required></div>
+            <div class="col-md-6"><label class="form-label" for="registerEmail">Correo electrónico</label><input class="form-control" id="registerEmail" name="email" type="email" autocomplete="email" maxlength="120" required></div>
+            <div class="col-12"><label class="form-label" for="registerUsername">Usuario</label><input class="form-control" id="registerUsername" name="username" autocomplete="username" minlength="4" maxlength="30" pattern="[A-Za-z0-9_.\-]+" title="Usa al menos 4 caracteres: letras, números, punto, guion o guion bajo." required><div class="form-text">Mínimo 4 caracteres; letras, números, punto, guion o guion bajo.</div></div>
+            <div class="col-md-6"><label class="form-label" for="registerPassword">Contraseña</label><input class="form-control" id="registerPassword" name="password" type="password" autocomplete="new-password" minlength="8" required><div class="form-text">Usa al menos 8 caracteres.</div></div>
+            <div class="col-md-6"><label class="form-label" for="confirmPassword">Confirmar contraseña</label><input class="form-control" id="confirmPassword" name="confirmPassword" type="password" autocomplete="new-password" minlength="8" required></div>
+            <div class="col-12"><p id="registerFeedback" class="small mb-0" role="alert"></p></div>
+            <div class="col-12"><button class="btn btn-oliva w-100 py-2" type="submit">Crear cuenta</button></div>
+          </div>
+        </form>
+        <p class="small text-secondary mt-4 mb-0">Demostración académica: los datos se guardan en el almacenamiento local de este navegador, no en un servidor. No uses una contraseña real.</p>
+      </div></div>
+      <p class="text-center mt-4">¿Ya tienes cuenta? <a href="#loginModal" data-bs-toggle="modal" data-bs-target="#loginModal">Inicia sesión</a></p>
+    </div></div>
+  </main>
+  <footer class="site-footer py-4"><div class="container d-flex flex-wrap justify-content-between gap-3"><span>© 2026 Casa Oliva · Cocina de temporada</span><div class="d-flex gap-3"><a href="https://www.tripadvisor.com/" target="_blank" rel="noopener noreferrer">Tripadvisor</a><a href="https://www.google.com/maps" target="_blank" rel="noopener noreferrer">Google Maps</a></div></div></footer>
+
+  <div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginTitle" aria-hidden="true"><div class="modal-dialog modal-dialog-centered"><div class="modal-content">
+    <div class="modal-header"><div><p class="eyebrow mb-1">Casa Oliva</p><h2 class="modal-title fs-4 section-title" id="loginTitle">Iniciar sesión</h2></div><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button></div>
+    <div class="modal-body"><form id="loginForm"><div class="mb-3"><label class="form-label" for="loginUser">Usuario o correo electrónico</label><input class="form-control" id="loginUser" autocomplete="username" required></div><div class="mb-3"><label class="form-label" for="loginPassword">Contraseña</label><input class="form-control" id="loginPassword" type="password" autocomplete="current-password" required></div><p id="loginError" class="text-danger small d-none" role="alert"></p><button class="btn btn-oliva w-100" type="submit">Entrar</button></form></div>
+  </div></div></div>
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script>
+    document.getElementById('registerForm').addEventListener('submit', function (event) {
+      event.preventDefault();
+      const form = event.currentTarget;
+      const feedback = document.getElementById('registerFeedback');
+      const password = document.getElementById('registerPassword').value;
+      const confirmation = document.getElementById('confirmPassword').value;
+      if (password !== confirmation) { feedback.textContent = 'Las contraseñas no coinciden.'; feedback.className = 'small mb-0 text-danger'; return; }
+      const user = {
+        name: document.getElementById('fullName').value.trim(),
+        document: document.getElementById('documentId').value.trim(),
+        email: document.getElementById('registerEmail').value.trim().toLowerCase(),
+        username: document.getElementById('registerUsername').value.trim(),
+        password: password
+      };
+      try {
+        const users = JSON.parse(localStorage.getItem('casaOlivaUsuarios') || '[]');
+        const duplicate = users.some(function (item) {
+          return item.username.toLowerCase() === user.username.toLowerCase() || item.email.toLowerCase() === user.email || item.document === user.document;
+        });
+        if (duplicate) { feedback.textContent = 'Ya existe una cuenta con ese usuario, correo o documento.'; feedback.className = 'small mb-0 text-danger'; return; }
+        users.push(user);
+        localStorage.setItem('casaOlivaUsuarios', JSON.stringify(users));
+        feedback.textContent = 'Registro exitoso. Ya puedes iniciar sesión.';
+        feedback.className = 'small mb-0 text-success';
+        form.reset();
+      } catch (storageError) {
+        feedback.textContent = 'No fue posible guardar el registro en este navegador.';
+        feedback.className = 'small mb-0 text-danger';
+      }
+    });
+    document.getElementById('loginForm').addEventListener('submit', function (event) {
+      event.preventDefault();
+      const login = document.getElementById('loginUser').value.trim().toLowerCase();
+      const password = document.getElementById('loginPassword').value;
+      const error = document.getElementById('loginError');
+      try {
+        const users = JSON.parse(localStorage.getItem('casaOlivaUsuarios') || '[]');
+        const user = users.find(function (item) { return (item.username.toLowerCase() === login || item.email.toLowerCase() === login) && item.password === password; });
+        if (!user) { error.textContent = 'Usuario o contraseña incorrectos. Revisa tus datos o regístrate.'; error.classList.remove('d-none'); return; }
+        sessionStorage.setItem('casaOlivaSesion', JSON.stringify({ name: user.name }));
+        if (window.location.pathname.split('/').pop() === 'index.html') {
+          window.location.hash = 'cuenta';
+          window.location.reload();
+        } else {
+          window.location.href = 'index.html#cuenta';
+        }
+      } catch (storageError) { error.textContent = 'No fue posible acceder al almacenamiento local de este navegador.'; error.classList.remove('d-none'); }
+    });
+  </script>
+</body>
+</html>
